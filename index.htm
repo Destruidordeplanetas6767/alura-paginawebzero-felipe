@@ -52,3 +52,93 @@
             margin-top: 30px;
             font-size: 1.1rem;
             line-height: 1.6;
+        }
+
+        .curiosidades h2 {
+            color: #ff0000;
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+        }
+
+        .reacoes {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .reacoes button {
+            background-color: #000;
+            color: #ff0000;
+            border: 2px solid #ff0000;
+            font-size: 1.5rem;
+            margin: 0 10px;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .reacoes button:hover {
+            background-color: #ff0000;
+            color: #000;
+        }
+
+        .contador {
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Red Dead Redemption 2 Continua Impressionando</h1>
+        <p class="subtitulo">Mesmo anos após o lançamento, a obra-prima da Rockstar segue viva — com uma comunidade apaixonada e visuais que ainda tiram o fôlego.</p>
+    </header>
+
+    <div class="container">
+        <img class="imagem-noticia" src="reddead2.png" alt="Gangue de Red Dead Redemption 2">
+        <div class="texto-noticia">
+            <p>Red Dead Redemption 2 é mais do que um jogo — é uma experiência cinematográfica. A jornada de Arthur Morgan e da gangue Van der Linde continua a emocionar jogadores pelo mundo, com detalhes que parecem saídos de um filme.</p>
+            <p>Mesmo hoje, fãs descobrem novas interações e segredos escondidos pelo mapa, provando o cuidado absurdo da Rockstar com cada pedaço desse universo.</p>
+        </div>
+
+        <!-- Segunda imagem -->
+        <img class="imagem-noticia" src="jorge.png" alt="Imagem adicional Jorge">
+
+        <!-- Curiosidades e impacto emocional -->
+        <div class="curiosidades">
+            <h2>Curiosidades e Impacto Emocional</h2>
+            <p>• O jogo levou quase 8 anos para ser desenvolvido, com mais de 2.000 pessoas envolvidas no processo.</p>
+            <p>• A atenção aos detalhes é tão grande que até os cavalos têm animações únicas e comportamento próprio.</p>
+            <p>• Muitos jogadores relatam que o final de Red Dead Redemption 2 é uma das experiências mais emocionantes que já tiveram em um videogame — uma mistura de perda, redenção e reflexão sobre o que significa ser leal.</p>
+            <p>• A trilha sonora e os diálogos criam uma conexão profunda com Arthur Morgan, tornando o jogo uma verdadeira jornada emocional.</p>
+        </div>
+
+        <!-- Feedback com contagem -->
+        <div class="reacoes">
+            <p>Gostou da notícia?</p>
+            <button id="likeBtn" title="Gostei">👍</button>
+            <button id="dislikeBtn" title="Não gostei">👎</button>
+            <div class="contador">
+                <span id="likeCount">0</span> Likes |
+                <span id="dislikeCount">0</span> Dislikes
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Portal de Notícias RDR2. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        let likes = 0;
+        let dislikes = 0;
+
+        document.getElementById("likeBtn").addEventListener("click", function() {
+            likes++;
+            document.getElementById("likeCount").textContent = likes;
+        });
+
+        document.getElementById("dislikeBtn").addEventListener("click", function() {
+            dislikes++;
+            document.getElement
