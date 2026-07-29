@@ -3,59 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notícia - Red Dead Redemption 2</title>
+    <title>Red Dead Redemption 2 - Notícia</title>
     <style>
-        /* ==========================================
-           CORES DA PÁGINA (TOTALMENTE PRETO E VERMELHO)
-           ========================================== */
         body {
-            background-color: #000000; /* Fundo 100% preto */
-            color: #ff0000;            /* Todas as letras vermelhas */
+            background-color: #000;
+            color: #ff0000;
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
         }
 
-        header {
-            background-color: #000000; /* Fundo do cabeçalho preto */
-            padding: 20px;
+        header, footer {
+            background-color: #000;
             text-align: center;
+            padding: 20px;
         }
 
         .container {
             max-width: 800px;
             margin: 20px auto;
             padding: 20px;
-            background-color: #000000; /* Fundo do conteúdo preto */
+            background-color: #000;
         }
 
-        footer {
-            background-color: #000000; /* Fundo do rodapé preto */
-            color: #ff0000;            /* Texto do rodapé vermelho */
-            text-align: center;
-            padding: 15px;
-            margin-top: 40px;
-        }
-
-        /* ==========================================
-           ESTILOS DOS TEXTOS E IMAGEM
-           ========================================== */
         h1 {
-            margin: 0;
             font-size: 2.5rem;
-            color: #ff0000; /* Título vermelho */
+            margin: 0;
         }
 
         .subtitulo {
             font-size: 1.2rem;
-            color: #ff0000; /* Subtítulo vermelho */
             margin-top: 10px;
             line-height: 1.4;
         }
 
         .imagem-noticia {
             width: 100%;
-            height: auto;
             border-radius: 6px;
             margin: 20px 0;
         }
@@ -63,7 +46,28 @@
         .texto-noticia {
             font-size: 1.1rem;
             line-height: 1.6;
-            color: #ff0000; /* Corpo do texto vermelho */
+        }
+
+        .reacoes {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .reacoes button {
+            background-color: #000;
+            color: #ff0000;
+            border: 2px solid #ff0000;
+            font-size: 1.5rem;
+            margin: 0 10px;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .reacoes button:hover {
+            background-color: #ff0000;
+            color: #000;
         }
     </style>
 </head>
@@ -71,20 +75,21 @@
 
     <header>
         <h1>Red Dead Redemption 2 Continua Impressionando</h1>
-        
-        <p class="subtitulo">Mesmo anos após o lançamento, a obra-prima da Rockstar mantém uma comunidade activa e gráficos surpreendentes.</p>
+        <p class="subtitulo">Mesmo anos após o lançamento, a obra-prima da Rockstar segue viva — com uma comunidade apaixonada e visuais que ainda tiram o fôlego.</p>
     </header>
 
     <div class="container">
-        
         <img class="imagem-noticia" src="reddead2.png" alt="Gangue de Red Dead Redemption 2">
-
         <div class="texto-noticia">
-            <p>Red Dead Redemption 2 é amplamente considerado um dos maiores marcos da história dos videogames. Com um mundo aberto incrivelmente detalhado, física realista e uma narrativa profunda focada na jornada de Arthur Morgan e a gangue Van der Linde, o título dita regras de imersão até hoje.</p>
-            
-            <p>Os jogadores continuam descobrindo novos segredos, interações e diálogos escondidos pelo mapa, provando o nível absurdo de atenção aos detalhes que a Rockstar Games dedicou ao projeto.</p>
+            <p>Red Dead Redemption 2 é mais do que um jogo — é uma experiência cinematográfica. A jornada de Arthur Morgan e da gangue Van der Linde continua a emocionar jogadores pelo mundo, com detalhes que parecem saídos de um filme.</p>
+            <p>Mesmo hoje, fãs descobrem novas interações e segredos escondidos pelo mapa, provando o cuidado absurdo da Rockstar com cada pedaço desse universo.</p>
         </div>
 
+        <div class="reacoes">
+            <p>Gostou da notícia?</p>
+            <button title="Gostei">👍</button>
+            <button title="Não gostei">👎</button>
+        </div>
     </div>
 
     <footer>
