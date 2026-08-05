@@ -97,15 +97,14 @@
 
     <div class="container">
         <img class="imagem-noticia" src="reddead2.png" alt="Gangue de Red Dead Redemption 2">
+        
         <div class="texto-noticia">
             <p>Red Dead Redemption 2 é mais do que um jogo — é uma experiência cinematográfica. A jornada de Arthur Morgan e da gangue Van der Linde continua a emocionar jogadores pelo mundo, com detalhes que parecem saídos de um filme.</p>
             <p>Mesmo hoje, fãs descobrem novas interações e segredos escondidos pelo mapa, provando o cuidado absurdo da Rockstar com cada pedaço desse universo.</p>
         </div>
 
-        <!-- Segunda imagem -->
         <img class="imagem-noticia" src="jorge.png" alt="Imagem adicional Jorge">
 
-        <!-- Curiosidades e impacto emocional -->
         <div class="curiosidades">
             <h2>Curiosidades e Impacto Emocional</h2>
             <p>• O jogo levou quase 8 anos para ser desenvolvido, com mais de 2.000 pessoas envolvidas no processo.</p>
@@ -114,7 +113,8 @@
             <p>• A trilha sonora e os diálogos criam uma conexão profunda com Arthur Morgan, tornando o jogo uma verdadeira jornada emocional.</p>
         </div>
 
-        <!-- Feedback com contagem -->
+        <img class="imagem-noticia" src="imagem3.png" alt="Imagem adicional 3 de Red Dead Redemption 2">
+
         <div class="reacoes">
             <p>Gostou da notícia?</p>
             <button id="likeBtn" title="Gostei">👍</button>
@@ -141,4 +141,8 @@
 
         document.getElementById("dislikeBtn").addEventListener("click", function() {
             dislikes++;
-            document.getElement
+            document.getElementById("dislikeCount").textContent = dislikes;
+        });
+    </script>
+</body>
+</html>
